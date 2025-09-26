@@ -110,6 +110,8 @@ def run_assistant():
             speak(f"Your name is {name}.")
         elif 'answer' or 'question' in command:
             answer_query()
+            speak("How else can I assist you?")
+            continue
         else:
             speak("I am sorry, I can't help with that.")
 if __name__ == "__main__":
