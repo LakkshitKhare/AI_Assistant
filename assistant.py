@@ -30,7 +30,10 @@ def answer_query():
         print("The assitant's answer maybe outdated mostly as older model is used")
         speak("If you want to continue asking questions, please say 'continue', else say 'stop'")
         listener = listen_for_command()
-        return listener
+        if 'continue' in listener:
+            answer_query()
+        else:
+            return 
                 
 
 
@@ -107,12 +110,6 @@ def run_assistant():
             speak(f"Your name is {name}.")
         elif 'answer' or 'question' in command:
             answer_query()
-            if 'continue' in answer_query():
-                speak(f"What is your next question? {name}")
-                answer_query()
-            elif 'stop' in answer_query():
-                speak("Alright, if you need anything else, just ask!")
-                
         else:
             speak("I am sorry, I can't help with that.")
 if __name__ == "__main__":
