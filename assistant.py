@@ -4,6 +4,7 @@ import datetime
 import google.generativeai as genai
 from dotenv import load_dotenv
 import os
+import sys 
 
 recognizer = sr.Recognizer()
 load_dotenv()
