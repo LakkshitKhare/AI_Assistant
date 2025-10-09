@@ -108,7 +108,7 @@ def run_assistant():
             speak("My name is LOLA, your personal assistant.")
         elif 'my name' in command:
             speak(f"Your name is {name}.")
-        elif 'answer' or 'question' in command:
+        elif 'answer' in command or 'question' in command:
             answer_query()
             speak("How else can I assist you?")
             continue
